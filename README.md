@@ -1,5 +1,5 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Courier+new&color=%23808080&size=40&width=800&duration=6969&lines=Welcome+to+my+profile!)](https://git.io/typing-svg)
-# <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> Hi there, I'm x.kpdo!
+# <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> Hi there, I'm Ivri!
 
 Just a little brief summary of who I am! I am 19 years old, studying Cyber Security & Computer Informations. I have over 2 years of experience with web development, and I am strongly confident I could improve more.
 
@@ -10,10 +10,10 @@ Just a little brief summary of who I am! I am 19 years old, studying Cyber Secur
 :pushpin: Fun fact: I don't like pizza</br>
 :mailbox: How to reach me: <a href="mailto:passedoutsober@gmail.com">passedoutsober@gmail.com</a>
 
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=xkpdo&theme=github_dark&hide=contribs,issues&show_icons=true&hide_border=true" alt="Kpdo's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xkpdo&theme=github_dark&layout=compact&hide_border=true" /></a> |
+| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api?username=ivri&theme=github_dark&hide=contribs,issues&show_icons=true&hide_border=true" alt="Ivri's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivri&theme=github_dark&layout=compact&hide_border=true" /></a> |
 | ------------- | ------------- |
 
-## Languages and Tools:
+## Languages and Tools: (OUTDATED)
 <div>
   <img width=50px src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png">&nbsp;&nbsp;&nbsp;
   <img width=50px src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Lua-Logo.svg/947px-Lua-Logo.svg.png">&nbsp;
@@ -29,7 +29,7 @@ Just a little brief summary of who I am! I am 19 years old, studying Cyber Secur
 
 </br>
 
-## My Workspace:
+## My Workspace: (OUTDATED)
 <img height=40 src="https://img.shields.io/badge/WINDOWS-blue?logo=windows"></br>
 <img height=40 src="https://img.shields.io/badge/AMD_Ryzen_5_5500-orange?logo=AMD"></br>
 <img height=40 src="https://img.shields.io/badge/GeForce_GTX_1650-white?logo=NVIDIA&color=000000"></br>
